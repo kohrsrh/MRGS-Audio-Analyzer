@@ -1,0 +1,27 @@
+# Arduino build artifacts
+build/
+*.bin
+*.elf
+*.map
+
+# Arduino IDE cache
+.arduino15/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Data files — don't commit actual experiment data
+# (remove these lines if you want to track your CSV files)
+REED.CSV
+GUITAR.CSV
+*.csv
+!data-templates/*.csv
+
+# VS Code
+.vscode/
